@@ -1,0 +1,202 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCRC - Smart City Research Center</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #0d47a1;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1565c0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        .hero {
+            padding: 60px 20px;
+            text-align: center;
+            background: white;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: #0d47a1;
+        }
+
+        .hero p {
+            font-size: 18px;
+            width: 70%;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        .btn {
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #0d47a1;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            color: #0d47a1;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SCRC - Smart City Research Center</h1>
+        <p>Building Smart and Sustainable Cities</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+       
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Welcome to SCRC</h1>
+        <p>
+            Smart City Research Center focuses on innovative technologies such as Artificial Intelligence,
+            IoT, Smart Transportation, Renewable Energy, and Cybersecurity to create modern urban solutions.
+        </p>
+
+        <button class="btn" onclick="showMessage()">Learn More</button>
+    </section>
+
+ <section class="section" id="about">
+        <h2>About SCRC</h2>
+        <p style="margin-top:20px; line-height:1.8; width:70%; margin-left:auto; margin-right:auto;">
+            SCRC collaborates with universities, industries, and governments to improve urban living using
+            advanced technologies and sustainable practices.
+        </p>
+         
+    </section>
+
+    <section class="section" id="projects">
+        <h2>Projects</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>digital twin</h3>
+                <p></p>
+         	<button class="btn" onclick="showMessage()">Learn More</button>
+
+            </div>
+
+            <div class="card">
+                <h3>wisun </h3>
+                <p></p>
+		<button class="btn" onclick="showMessage()">Learn More</button>
+            </div>
+
+            <div class="card">
+                <h3>smart spaces</h3>
+                <p></p>
+		<button class="btn" onclick="showMessage()">Learn More</button>
+            </div>
+
+	    <div class="card">
+                <h3>home automa</h3>
+                <p></p>
+		<button class="btn" onclick="showMessage()">Learn More</button>
+            </div>
+
+	    <div class="card">
+                <h3>crowd management</h3>
+                <p></p>
+		<button class="btn" onclick="showMessage()">Learn More</button>
+            </div>
+
+	    <div class="card">
+		<h3>cTOP</h3>
+		<p>The City IoT Operating Platform (ctOP) is a lightweight oneM2M wrapper designed to improve interoperability and simplify IoT device integration.</p>
+		<button class="btn" onclick="showMessage()">Learn More</button>
+
+	   </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p style="margin-top:20px;">Email: scrc@example.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Location: India</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Smart City Research Center | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Welcome to Smart City Research Center!");
+        }
+    </script>
+
+</body>
+</html>

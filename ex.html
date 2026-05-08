@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SCRC Projects</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background:#f0f0f0;
+            margin:0;
+            padding:0;
+        }
+
+        h1{
+            text-align:center;
+            margin-top:30px;
+            color:#222;
+        }
+
+        /* Moving line */
+        .moving-line{
+            width:100%;
+            background:#0b4dbb;
+            color:white;
+            padding:10px;
+            overflow:hidden;
+            white-space:nowrap;
+            box-sizing:border-box;
+        }
+
+        .moving-text{
+            display:inline-block;
+            padding-left:100%;
+            animation:moveText 12s linear infinite;
+        }
+
+        @keyframes moveText{
+            from{
+                transform:translateX(0);
+            }
+            to{
+                transform:translateX(-100%);
+            }
+        }
+
+        /* Scroll container */
+        .projects-container{
+            display:flex;
+            overflow-x:auto;
+            gap:20px;
+            padding:30px;
+            scroll-behavior:smooth;
+        }
+
+        /* Hide scrollbar optional */
+        .projects-container::-webkit-scrollbar{
+            height:10px;
+        }
+
+        .projects-container::-webkit-scrollbar-thumb{
+            background:#0b4dbb;
+            border-radius:10px;
+        }
+
+        /* Cards */
+        .card{
+            min-width:280px;
+            background:white;
+            border-radius:15px;
+            padding:15px;
+            text-align:center;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .card img{
+            width:100%;
+            height:180px;
+            object-fit:cover;
+            border-radius:10px;
+        }
+
+        .card h2{
+            color:#0b4dbb;
+        }
+
+        .card p{
+            color:#444;
+        }
+
+        button{
+            background:#0b4dbb;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#08398c;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Smart City Research Center</h1>
+
+    <!-- Moving Line -->
+    <div class="moving-line">
+        <div class="moving-text">
+            Welcome to Smart City Research Center | IoT Lab | AI Projects | Smart Innovation |
+        </div>
+    </div>
+
+    <h1>Projects</h1>
+
+    <div class="projects-container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="">
+            <h2>Digital Twin</h2>
+            <p>Smart monitoring system for city infrastructure.</p>
+            <button onclick="showMsg('Digital Twin')">Learn More</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" alt="">
+            <h2>Visun</h2>
+            <p>AI based visualization and analytics platform.</p>
+            <button onclick="showMsg('Visun')">Learn More</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="">
+            <h2>Smart Spaces</h2>
+            <p>Automation and smart environment control.</p>
+            <button onclick="showMsg('Smart Spaces')">Learn More</button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="">
+            <h2>Home Automation</h2>
+            <p>IoT enabled smart home solutions.</p>
+            <button onclick="showMsg('Home Automation')">Learn More</button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a" alt="">
+            <h2>Crowd Management</h2>
+            <p>AI system for public crowd analysis and safety.</p>
+            <button onclick="showMsg('Crowd Management')">Learn More</button>
+        </div>
+
+    </div>
+
+    <script>
+
+        function showMsg(project){
+            alert("Welcome to " + project + " Project");
+        }
+
+    </script>
+
+</body>
+</html>
